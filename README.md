@@ -37,7 +37,7 @@ products, inventory, sales, customers, and stock movements.
 
 Clone the repository:
 
-    git clone YOUR_REPOSITORY_URL
+    git clone inventory-management-system
 
 Navigate into the project:
 
