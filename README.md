@@ -37,7 +37,7 @@ products, inventory, sales, customers, and stock movements.
 
 Clone the repository:
 
-    git clone inventory-management-system
+    git clone https://github.com/Herve004/inventory-management-system.git
 
 Navigate into the project:
 
