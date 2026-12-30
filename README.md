@@ -77,19 +77,21 @@ Core application functionality implemented.
 ## Screenshots
 
 ### Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/Dashboard.png)
 
 ### Product Management
-![Products](screenshots/products.png)
+![Products](screenshots/Products.png)
 
 ### Stock History
-![Stock History](screenshots/stock-history.png)
+![Stock History](screenshots/Stock%20History.png)
 
 ### Sales Management
-![Sales](screenshots/sales.png)
+![Sales](screenshots/Sales.png)
 
 ### Customer Management
-![Customers](screenshots/customers.png)
+![Customers](screenshots/Customers.png)
 
 ### Reports & Analytics
-![Reports1,Reports2,Reports3](screenshots/reports.png)
+![Reports Overview](screenshots/Reports1.png)
+![Reports Details](screenshots/Reports2.png)
+![Reports Export](screenshots/Reports3.png)
